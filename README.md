@@ -6,8 +6,8 @@
 
 `██████░░░░░░░░░░░░░░` **29%**  (52/179 mavzu)
 
-- ⭐ Jami ball: **128875**
-- 📤 GitHubga yuborilgan topshiriqlar: **657**
+- ⭐ Jami ball: **129050**
+- 📤 GitHubga yuborilgan topshiriqlar: **658**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
@@ -66,4 +66,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-11-28 05:31</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-11-30 18:51</sub>
